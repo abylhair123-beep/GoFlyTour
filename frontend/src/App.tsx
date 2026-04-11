@@ -1,0 +1,18 @@
+import { Route, Routes } from 'react-router-dom'
+import Navbar from './components/layout/Navbar'
+import Footer from './components/layout/Footer'
+import ProtectedRoute from './components/auth/ProtectedRoute'
+import RoleRoute from './components/auth/RoleRoute'
+import HomePage from './pages/HomePage'
+import ToursPage from './pages/ToursPage'
+import TourDetailsPage from './pages/TourDetailsPage'
+import LoginPage from './pages/LoginPage'
+import RegisterPage from './pages/RegisterPage'
+import ProfilePage from './pages/ProfilePage'
+import MyBookingsPage from './pages/MyBookingsPage'
+import FavoritesPage from './pages/FavoritesPage'
+import ManagerDashboardPage from './pages/ManagerDashboardPage'
+import AdminDashboardPage from './pages/AdminDashboardPage'
+import NotFoundPage from './pages/NotFoundPage'
+
+export default function App(){return <><Navbar/><main className='container'><Routes><Route path='/' element={<HomePage/>}/><Route path='/tours' element={<ToursPage/>}/><Route path='/tours/:id' element={<TourDetailsPage/>}/><Route path='/login' element={<LoginPage/>}/><Route path='/register' element={<RegisterPage/>}/><Route path='/profile' element={<ProtectedRoute><ProfilePage/></ProtectedRoute>}/><Route path='/bookings' element={<ProtectedRoute><MyBookingsPage/></ProtectedRoute>}/><Route path='/favorites' element={<ProtectedRoute><FavoritesPage/></ProtectedRoute>}/><Route path='/manager' element={<RoleRoute roles={['manager','admin']}><ManagerDashboardPage/></RoleRoute>}/><Route path='/admin' element={<RoleRoute roles={['admin']}><AdminDashboardPage/></RoleRoute>}/><Route path='*' element={<NotFoundPage/>}/></Routes></main><Footer/></>}
