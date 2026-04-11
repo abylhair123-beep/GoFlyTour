@@ -1,0 +1,1 @@
+export default function Pagination({offset,setOffset}:{offset:number;setOffset:(v:number)=>void}){return <div><button onClick={()=>setOffset(Math.max(0,offset-10))}>Prev</button><button onClick={()=>setOffset(offset+10)}>Next</button></div>}
