@@ -1,64 +1,67 @@
-# GoFlyTour Travel Agency Platform
+# Restaurant QR Menu (React + Vite)
 
-Fullstack туристическая платформа (FastAPI + React + PostgreSQL + Redis + Docker).
+Готовый мини-сайт QR-меню для ресторана без backend. Можно деплоить на **Vercel** или **Netlify** как статический frontend.
 
-## Stack
-- Backend: FastAPI, SQLAlchemy 2, Alembic, PostgreSQL, Redis, JWT, passlib, pytest
-- Frontend: React, TypeScript, Vite, React Router, Axios, Zustand
-- Infra: Docker, docker-compose, Nginx
+## Стек
+- React 18 + Vite + TypeScript
+- Чистый CSS (без Tailwind)
+- JSON как источник данных меню
 
-## Run with Docker
-```bash
-cp .env.example .env
-docker compose up --build
+## Функционал
+- Header с логотипом, названием и номером стола
+- Sticky-категории (горизонтальный скролл)
+- Список блюд по выбранной категории
+- Карточки блюд (фото, название, описание, цена)
+- Кнопка **«Позвать официанта»** с alert
+- Кнопки-заглушки: WhatsApp и Instagram
+- Поддержка query-параметра: `?table=1`, `?table=2` и т.д.
+
+## Структура
+```text
+frontend/
+  src/
+    components/
+      CategoryTabs.tsx
+      FooterActions.tsx
+      Header.tsx
+      MenuItemCard.tsx
+    data/
+      menu.json
+    utils/
+      table.ts
+    App.tsx
+    main.tsx
+    styles.css
+    types.ts
+  package.json
+  tsconfig.json
+  vite.config.ts
 ```
-API: `http://localhost/api/v1`, Frontend: `http://localhost`
 
-## Local backend run
-```bash
-cd backend
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-alembic upgrade head
-python -m app.seed
-uvicorn app.main:app --reload
-```
-
-## Local frontend run
+## Запуск локально
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
 
-## Migrations
+## Сборка
 ```bash
-cd backend
-alembic upgrade head
+cd frontend
+npm run build
+npm run preview
 ```
 
-## Seed
-```bash
-cd backend
-python -m app.seed
-```
+## Деплой
 
-## Test accounts
-- admin@gofly.local / Admin123!
-- manager@gofly.local / Manager123!
-- john@gofly.local / User12345
+### Vercel
+- Framework Preset: `Vite`
+- Root Directory: `frontend`
+- Build Command: `npm run build`
+- Output Directory: `dist`
 
-## Roles
-- user
-- manager
-- admin
+### Netlify
+- Base directory: `frontend`
+- Build command: `npm run build`
+- Publish directory: `frontend/dist`
 
-## Main endpoints
-- Auth: `/api/v1/auth/*`
-- Tours: `/api/v1/tours`
-- Bookings: `/api/v1/bookings`
-- Reviews: `/api/v1/reviews`
-- Payments: `/api/v1/payments`
-- Favorites: `/api/v1/favorites`
-- Admin: `/api/v1/admin/*`
-- Manager: `/api/v1/manager/*`

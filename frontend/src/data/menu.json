@@ -1,0 +1,313 @@
+{
+  "restaurant": {
+    "name": "Ерасик",
+    "tagline": "QR-меню ресторана",
+    "logoText": "ER"
+  },
+  "categories": [
+    {
+      "id": "hot",
+      "name": "Горячие блюда",
+      "items": [
+        {
+          "id": "sazan",
+          "name": "Сазан",
+          "description": "Жареный сазан с хрустящей корочкой.",
+          "price": "2740 ₸ (0.5 кг), 5490 ₸ (1 кг)",
+          "image": "https://images.unsplash.com/photo-1544943910-4c1dc44aab44?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "sudak",
+          "name": "Судак",
+          "description": "Нежное филе судака на гриле.",
+          "price": "2240 ₸ / 4490 ₸",
+          "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "okun",
+          "name": "Окунь",
+          "description": "Классический окунь, подается с лимоном.",
+          "price": "990 ₸",
+          "image": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "karas",
+          "name": "Карась",
+          "description": "Домашний рецепт жареного карася.",
+          "price": "840 ₸ / 1690 ₸",
+          "image": "https://images.unsplash.com/photo-1615937657715-bc7b4b7962b7?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "sazan-steak",
+          "name": "Стейк из сазана",
+          "description": "Сочный стейк из сазана с овощами.",
+          "price": "4990 ₸",
+          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "soups",
+      "name": "Супы",
+      "items": [
+        {
+          "id": "ramen",
+          "name": "Рамен",
+          "description": "Ароматный бульон, лапша и курица.",
+          "price": "2090 ₸",
+          "image": "https://images.unsplash.com/photo-1557872943-16a5ac26437e?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "ramen-seafood",
+          "name": "Рамен с морепродуктами",
+          "description": "Рамен с креветками и кальмаром.",
+          "price": "2790 ₸",
+          "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "uha",
+          "name": "Уха",
+          "description": "Классическая уха из свежей рыбы.",
+          "price": "1990 ₸",
+          "image": "https://images.unsplash.com/photo-1604908554027-1049f1cb1a9b?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "chicken-soup",
+          "name": "Куриный суп",
+          "description": "Легкий суп с курицей и лапшой.",
+          "price": "1290 ₸",
+          "image": "https://images.unsplash.com/photo-1604908176997-4315f778f4cb?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "solyanka",
+          "name": "Солянка",
+          "description": "Насыщенный мясной суп с оливками.",
+          "price": "1590 ₸",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "name": "Закуски",
+      "items": [
+        {
+          "id": "cheese-sticks",
+          "name": "Сырные палочки",
+          "description": "Тянущийся сыр в хрустящей панировке.",
+          "price": "1590 ₸",
+          "image": "https://images.unsplash.com/photo-1548340748-6d2b7d7da280?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "fries",
+          "name": "Фри",
+          "description": "Золотистый картофель фри.",
+          "price": "590 ₸ / 1190 ₸",
+          "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "wings",
+          "name": "Крылышки",
+          "description": "Острые куриные крылышки.",
+          "price": "2190 ₸",
+          "image": "https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "nuggets",
+          "name": "Наггетсы",
+          "description": "Нежные куриные наггетсы.",
+          "price": "1090 ₸",
+          "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "shrimp",
+          "name": "Креветки",
+          "description": "Обжаренные креветки со специями.",
+          "price": "3490 ₸",
+          "image": "https://images.unsplash.com/photo-1565680018434-b513d9cc99ff?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "name": "Салаты",
+      "items": [
+        {
+          "id": "caesar",
+          "name": "Цезарь",
+          "description": "Салат с курицей, сыром и соусом цезарь.",
+          "price": "2490 ₸",
+          "image": "https://images.unsplash.com/photo-1551248429-40975aa4de74?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "greek",
+          "name": "Греческий",
+          "description": "Свежие овощи, фета и оливки.",
+          "price": "2290 ₸",
+          "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "achuchuk",
+          "name": "Ачучук",
+          "description": "Легкий салат из томатов и лука.",
+          "price": "1790 ₸",
+          "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "name": "Пицца",
+      "items": [
+        {
+          "id": "pepperoni",
+          "name": "Пепперони",
+          "description": "Классическая пицца с пепперони.",
+          "price": "2200 ₸",
+          "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "margarita",
+          "name": "Маргарита",
+          "description": "Томатный соус, моцарелла и базилик.",
+          "price": "2000 ₸",
+          "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "four-seasons",
+          "name": "4 сезона",
+          "description": "Четыре вкуса в одной пицце.",
+          "price": "2450 ₸",
+          "image": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "name": "Бургеры",
+      "items": [
+        {
+          "id": "hamburger",
+          "name": "Гамбургер",
+          "description": "Классический бургер с говядиной.",
+          "price": "1790 ₸",
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "cheeseburger",
+          "name": "Чизбургер",
+          "description": "Бургер с двойным сыром.",
+          "price": "2090 ₸",
+          "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "double-cheese",
+          "name": "Дабл чиз",
+          "description": "Большой бургер с двумя котлетами.",
+          "price": "2390 ₸",
+          "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "doner",
+      "name": "Донер",
+      "items": [
+        {
+          "id": "doner-classic",
+          "name": "Донер классический",
+          "description": "Лаваш, мясо, овощи и фирменный соус.",
+          "price": "1690 ₸",
+          "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "sets",
+      "name": "Сеты",
+      "items": [
+        {
+          "id": "family-set",
+          "name": "Семейный сет",
+          "description": "Ассорти из горячего и закусок на компанию.",
+          "price": "7990 ₸",
+          "image": "https://images.unsplash.com/photo-1520209759809-a9bcb6cb3241?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "combo",
+      "name": "Комбо",
+      "items": [
+        {
+          "id": "combo-lunch",
+          "name": "Комбо ланч",
+          "description": "Суп, горячее и напиток по выгодной цене.",
+          "price": "3490 ₸",
+          "image": "https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": "Напитки",
+      "items": [
+        {
+          "id": "cola",
+          "name": "Coca-Cola",
+          "description": "Охлажденный газированный напиток.",
+          "price": "850 / 1100 ₸",
+          "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "fanta",
+          "name": "Fanta",
+          "description": "Апельсиновый газированный напиток.",
+          "price": "850 / 1100 ₸",
+          "image": "https://images.unsplash.com/photo-1610878180933-123728745d22?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "fuse-tea",
+          "name": "Fuse Tea",
+          "description": "Холодный чай с фруктовым вкусом.",
+          "price": "800 ₸",
+          "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "saryagash",
+          "name": "Сарыагаш",
+          "description": "Минеральная вода.",
+          "price": "590 ₸",
+          "image": "https://images.unsplash.com/photo-1564419434668-8fddf9c6d2b0?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "name": "Чай",
+      "items": [
+        {
+          "id": "black-tea",
+          "name": "Черный чай",
+          "description": "Крепкий черный чай.",
+          "price": "500 ₸",
+          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "green-tea",
+          "name": "Зеленый чай",
+          "description": "Легкий ароматный зеленый чай.",
+          "price": "700 ₸",
+          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "milk-tea",
+          "name": "Чай с молоком",
+          "description": "Нежный чай с добавлением молока.",
+          "price": "700 ₸",
+          "image": "https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  ]
+}

@@ -1,18 +1,49 @@
-import { Route, Routes } from 'react-router-dom'
-import Navbar from './components/layout/Navbar'
-import Footer from './components/layout/Footer'
-import ProtectedRoute from './components/auth/ProtectedRoute'
-import RoleRoute from './components/auth/RoleRoute'
-import HomePage from './pages/HomePage'
-import ToursPage from './pages/ToursPage'
-import TourDetailsPage from './pages/TourDetailsPage'
-import LoginPage from './pages/LoginPage'
-import RegisterPage from './pages/RegisterPage'
-import ProfilePage from './pages/ProfilePage'
-import MyBookingsPage from './pages/MyBookingsPage'
-import FavoritesPage from './pages/FavoritesPage'
-import ManagerDashboardPage from './pages/ManagerDashboardPage'
-import AdminDashboardPage from './pages/AdminDashboardPage'
-import NotFoundPage from './pages/NotFoundPage'
+import { useMemo, useState } from 'react';
+import { Header } from './components/Header';
+import { CategoryTabs } from './components/CategoryTabs';
+import { MenuItemCard } from './components/MenuItemCard';
+import { FooterActions } from './components/FooterActions';
+import menuData from './data/menu.json';
+import { getTableFromQuery } from './utils/table';
+import type { MenuData } from './types';
 
-export default function App(){return <><Navbar/><main className='container'><Routes><Route path='/' element={<HomePage/>}/><Route path='/tours' element={<ToursPage/>}/><Route path='/tours/:id' element={<TourDetailsPage/>}/><Route path='/login' element={<LoginPage/>}/><Route path='/register' element={<RegisterPage/>}/><Route path='/profile' element={<ProtectedRoute><ProfilePage/></ProtectedRoute>}/><Route path='/bookings' element={<ProtectedRoute><MyBookingsPage/></ProtectedRoute>}/><Route path='/favorites' element={<ProtectedRoute><FavoritesPage/></ProtectedRoute>}/><Route path='/manager' element={<RoleRoute roles={['manager','admin']}><ManagerDashboardPage/></RoleRoute>}/><Route path='/admin' element={<RoleRoute roles={['admin']}><AdminDashboardPage/></RoleRoute>}/><Route path='*' element={<NotFoundPage/>}/></Routes></main><Footer/></>}
+const data = menuData as MenuData;
+
+export default function App() {
+  const [table] = useState(() => getTableFromQuery(window.location.search));
+  const [activeCategoryId, setActiveCategoryId] = useState(data.categories[0]?.id ?? '');
+
+  const activeCategory = useMemo(
+    () => data.categories.find((category) => category.id === activeCategoryId) ?? data.categories[0],
+    [activeCategoryId]
+  );
+
+  return (
+    <div className="page">
+      <Header
+        name={data.restaurant.name}
+        tagline={data.restaurant.tagline}
+        logoText={data.restaurant.logoText}
+        table={table}
+      />
+
+      <CategoryTabs
+        categories={data.categories}
+        activeCategoryId={activeCategory?.id ?? ''}
+        onSelect={setActiveCategoryId}
+      />
+
+      <main className="menu-section">
+        <h2>{activeCategory?.name}</h2>
+
+        <div className="dish-grid">
+          {activeCategory?.items.map((item) => (
+            <MenuItemCard key={item.id} item={item} />
+          ))}
+        </div>
+      </main>
+
+      <FooterActions />
+    </div>
+  );
+}
