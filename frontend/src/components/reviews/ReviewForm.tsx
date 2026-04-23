@@ -1,2 +1,0 @@
-import { useState } from 'react'
-export default function ReviewForm({onSubmit}:{onSubmit:(rating:number,text:string)=>void}){const [rating,setRating]=useState(5);const [text,setText]=useState('');return <form onSubmit={e=>{e.preventDefault();onSubmit(rating,text)}}><input type='number' min={1} max={5} value={rating} onChange={e=>setRating(+e.target.value)} /><textarea value={text} onChange={e=>setText(e.target.value)} /><button>Send review</button></form>}
